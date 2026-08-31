@@ -4,7 +4,7 @@ E-commerce de farmácia desenvolvido para simular uma plataforma de vendas onlin
 
 ## 🎥 Demonstração
 
-[![Demonstração do projeto]
+
 
 ## 🚀 Funcionalidades
 
